@@ -8,7 +8,7 @@ sportVakjes.forEach((vak, index) => {
     const key = "27_jan_sportvak_" + index;
 
     // 🔥 laden uit Firebase
-    db.collection("jan_sport").doc(key).get().then(doc => {
+    db.collection("27_jan_sport").doc(key).get().then(doc => {
         if (doc.exists && doc.data().gekozen === true) {
             vak.classList.add("gekozen");
         }

@@ -77,7 +77,7 @@ function saveDay(day) {
   const cells = dayQuarterCells[day - 1];
   const active = cells.map(c => c.classList.contains("active"));
 
-  db.collection("jan_sleep").doc(`day_${day}`).set({
+  db.collection("27_jan_sleep").doc(`day_${day}`).set({
     active
   });
 }

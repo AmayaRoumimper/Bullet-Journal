@@ -15,10 +15,10 @@ for (let itemIndex = 1; itemIndex <= 8; itemIndex++) {
   labelInput.placeholder = "Naam...";
 
   // ⭐ Unieke JANUARI key voor labels
-  labelInput.dataset.key = `jan_tracker_label_${itemIndex}`;
+  labelInput.dataset.key = `27_jan_tracker_label_${itemIndex}`;
 
   // 🔥 laad label uit Firebase
-  db.collection("jan_tracker_labels").doc(labelInput.dataset.key).get().then(doc => {
+  db.collection("27_jan_tracker_labels").doc(labelInput.dataset.key).get().then(doc => {
     if (doc.exists) {
       labelInput.value = doc.data().value || "";
     }
@@ -26,7 +26,7 @@ for (let itemIndex = 1; itemIndex <= 8; itemIndex++) {
 
   // 🔥 opslaan label in Firebase
   labelInput.addEventListener("input", () => {
-    db.collection("jan_tracker_labels").doc(labelInput.dataset.key).set({
+    db.collection("27_jan_tracker_labels").doc(labelInput.dataset.key).set({
       value: labelInput.value
     });
   });
@@ -71,10 +71,10 @@ function createDayCell(itemIndex, dayNumber) {
   cell.textContent = dayNumber;
 
   // ⭐ Unieke JANUARI key voor dag-vakjes
-  const key = `jan_tracker_item${itemIndex}_day${dayNumber}`;
+  const key = `27_jan_tracker_item${itemIndex}_day${dayNumber}`;
 
   // 🔥 laad kleur uit Firebase
-  db.collection("jan_tracker_days").doc(key).get().then(doc => {
+  db.collection("27_jan_tracker_days").doc(key).get().then(doc => {
     if (doc.exists && doc.data().active === true) {
       cell.classList.add("active");
     }
@@ -84,7 +84,7 @@ function createDayCell(itemIndex, dayNumber) {
   cell.addEventListener("click", () => {
     const active = cell.classList.toggle("active");
 
-    db.collection("jan_tracker_days").doc(key).set({
+    db.collection("27_jan_tracker_days").doc(key).set({
       active: active
     });
   });

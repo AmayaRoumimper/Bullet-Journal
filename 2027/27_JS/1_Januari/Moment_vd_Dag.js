@@ -21,11 +21,11 @@ for (let day = 1; day <= 31; day++) {
   input.placeholder = "Moment van de dag...";
 
   // ⭐ Unieke key voor JANUARI
-  const key = `jan_moment_day_${day}`;
+  const key = `27_jan_moment_day_${day}`;
   input.dataset.key = key;
 
   /* 🔥 1. Laden uit Firebase */
-  db.collection("jan_moment").doc(key).get().then(doc => {
+  db.collection("27_jan_moment").doc(key).get().then(doc => {
     if (doc.exists) {
       input.value = doc.data().value || "";
     }
@@ -33,7 +33,7 @@ for (let day = 1; day <= 31; day++) {
 
   /* 🔥 2. Opslaan in Firebase */
   input.addEventListener("input", () => {
-    db.collection("jan_moment").doc(key).set({
+    db.collection("27_jan_moment").doc(key).set({
       value: input.value
     });
   });
