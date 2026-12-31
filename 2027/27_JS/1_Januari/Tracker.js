@@ -183,10 +183,10 @@ for (let layer = 0; layer < LAYERS - 1; layer++) {
         cell.style.cursor = "pointer";
 
         // ⭐ Unieke JANUARI key
-        const key = `jan_cell_${layer}_${d}`;
+        const key = `27_jan_cell_${layer}_${d}`;
 
         // 🔥 laden uit Firebase
-        db.collection("jan_tracker_cells").doc(key).get().then(doc => {
+        db.collection("27_jan_tracker_cells").doc(key).get().then(doc => {
             if (doc.exists) {
                 const saved = doc.data().color;
                 if (saved) cell.setAttribute("fill", saved);
@@ -200,7 +200,7 @@ for (let layer = 0; layer < LAYERS - 1; layer++) {
                 const newColor = (current === resetColor) ? singleColor : resetColor;
                 cell.setAttribute("fill", newColor);
 
-                db.collection("jan_tracker_cells").doc(key).set({
+                db.collection("27_jan_tracker_cells").doc(key).set({
                     color: newColor
                 });
                 return;
@@ -212,7 +212,7 @@ for (let layer = 0; layer < LAYERS - 1; layer++) {
 
             cell.setAttribute("fill", newColor);
 
-            db.collection("jan_tracker_cells").doc(key).set({
+            db.collection("27_jan_tracker_cells").doc(key).set({
                 color: newColor
             });
         });
@@ -239,7 +239,7 @@ woordVakken.forEach((vak) => {
     const key = `jan_${vak.dataset.key}`;
 
     // 🔥 laden uit Firebase
-    db.collection("jan_tracker_words").doc(key).get().then(doc => {
+    db.collection("27_jan_tracker_words").doc(key).get().then(doc => {
         if (doc.exists) {
             vak.value = doc.data().value || "";
         }
@@ -247,7 +247,7 @@ woordVakken.forEach((vak) => {
 
     // 🔥 opslaan in Firebase
     vak.addEventListener("input", () => {
-        db.collection("jan_tracker_words").doc(key).set({
+        db.collection("27_jan_tracker_words").doc(key).set({
             value: vak.value
         });
     });

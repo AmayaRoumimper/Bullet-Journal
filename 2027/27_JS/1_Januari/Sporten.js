@@ -5,7 +5,7 @@ const sportVakjes = document.querySelectorAll('.vak');
 sportVakjes.forEach((vak, index) => {
 
     // ⭐ Unieke key voor JANUARI
-    const key = "jan_sportvak_" + index;
+    const key = "27_jan_sportvak_" + index;
 
     // 🔥 laden uit Firebase
     db.collection("jan_sport").doc(key).get().then(doc => {
@@ -19,7 +19,7 @@ sportVakjes.forEach((vak, index) => {
         vak.classList.toggle("gekozen");
 
         // 🔥 opslaan in Firebase
-        db.collection("jan_sport").doc(key).set({
+        db.collection("27_jan_sport").doc(key).set({
             gekozen: vak.classList.contains("gekozen")
         });
     });
