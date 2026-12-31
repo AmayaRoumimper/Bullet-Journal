@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bullet Journal – Cover</title>
+    <link rel="stylesheet" href="/Cover.css">
+</head>
+
+<body>
+    <div id="login">
+        <h2>Log in</h2>
+        <input type="email" id="email" placeholder="E-mail">
+        <input type="password" id="password" placeholder="Wachtwoord">
+        <button id="loginBtn">Log in</button>
+        <p id="loginError" style="color:red; display:none;">Login mislukt</p>
+    </div>
+
+
+    <div id="content" style="display:none;">
+
+        <button id="logoutBtn" class="logout-button">Uitloggen</button>
+
+        <nav>
+            <a href="/2027/2027.html">2027</a>
+
+        </nav>
+
+        <div class="cover-container">
+            <h1 class="title">Bullet Journal</h1>
+            <h2 class="subtitle">Amaya Roumimper</h2>
+
+            <div class="divider"></div>
+
+            <p class="quote">2027</p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script src="/2027/27_JS/Firebase-init.js"></script>
+    <script src="/2027/27_JS/Cover.js"></script>
+
+</body>
+
+</html>
