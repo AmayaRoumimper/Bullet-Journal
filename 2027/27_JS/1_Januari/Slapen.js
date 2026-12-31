@@ -58,7 +58,7 @@ for (let day = 1; day <= DAYS; day++) {
 for (let day = 1; day <= DAYS; day++) {
   const cells = dayQuarterCells[day - 1];
 
-  db.collection("27_jan_sleep").doc(`day_${day}`).get().then(doc => {
+  db.collection("27_jan_sleep").doc(`27_day_${day}`).get().then(doc => {
     if (doc.exists) {
       const data = doc.data();
       const active = data.active || [];
@@ -77,7 +77,7 @@ function saveDay(day) {
   const cells = dayQuarterCells[day - 1];
   const active = cells.map(c => c.classList.contains("active"));
 
-  db.collection("27_jan_sleep").doc(`day_${day}`).set({
+  db.collection("27_jan_sleep").doc(`27_day_${day}`).set({
     active
   });
 }
