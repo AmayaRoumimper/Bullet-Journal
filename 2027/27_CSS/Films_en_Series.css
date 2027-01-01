@@ -15,7 +15,7 @@ nav {
   top: 0;
   left: 0;
   width: 100%;
-  background: #500000;
+  background: #050050;
   padding: 15px 0;
   text-align: center;
   border-bottom: 1px solid #ffffff;
@@ -36,7 +36,7 @@ nav a:hover {
     position: fixed;
     top: 6px;
     right: 6px;
-    background-color: #500000;
+    background-color: #050050;
     color: white;
     border: none;
     padding: 10px 15px;
@@ -47,7 +47,7 @@ nav a:hover {
 }
 
 .logout-button:hover {
-    background-color: #500000;
+    background-color: #050050;
 }
 
 .title {
