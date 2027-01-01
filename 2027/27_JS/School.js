@@ -1,7 +1,7 @@
 const vakjes = document.querySelectorAll('.vak');
 
 const kleuren = [
-    "#750000", // rood (startkleur)
+    "#080080", // blauw (startkleur)
     "#8b004f",
     "#ff00aa",
     "#ff66cc",
