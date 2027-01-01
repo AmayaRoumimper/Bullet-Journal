@@ -4,7 +4,7 @@ const vakjes = document.querySelectorAll('.vak');
 vakjes.forEach((vak, index) => {
     const key = "boekenvak_" + index;
 
-    db.collection("boekenvakken").doc(key).get().then(doc => {
+    db.collection("27_boekenvakken").doc(key).get().then(doc => {
         if (doc.exists && doc.data().gekozen === true) {
             vak.classList.add('gekozen');
         }
@@ -16,7 +16,7 @@ vakjes.forEach((vak, index) => {
 
         const status = vak.classList.toggle('gekozen');
 
-        db.collection("boekenvakken").doc(key).set({
+        db.collection("27_boekenvakken").doc(key).set({
             gekozen: status
         });
     });

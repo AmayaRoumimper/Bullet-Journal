@@ -4,7 +4,7 @@ inputs.forEach(input => {
     const key = "wenslijst_" + input.dataset.key;
 
     // 🔥 Laden uit Firebase
-    db.collection("wenslijst").doc(key).get().then(doc => {
+    db.collection("27_wenslijst").doc(key).get().then(doc => {
         if (doc.exists) {
             const data = doc.data();
 
@@ -19,11 +19,11 @@ inputs.forEach(input => {
     // 🔥 Opslaan in Firebase
     input.addEventListener('input', () => {
         if (input.type === "checkbox") {
-            db.collection("wenslijst").doc(key).set({
+            db.collection("27_wenslijst").doc(key).set({
                 checked: input.checked
             });
         } else {
-            db.collection("wenslijst").doc(key).set({
+            db.collection("27_wenslijst").doc(key).set({
                 value: input.value
             });
         }

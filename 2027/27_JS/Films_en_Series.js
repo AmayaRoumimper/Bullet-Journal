@@ -2,7 +2,7 @@ function loadField(field) {
   const key = field.dataset.id;
 
   // 🔥 1. Waarde laden uit Firebase
-  db.collection("media_fields").doc(key).get().then(doc => {
+  db.collection("27_media_fields").doc(key).get().then(doc => {
     if (doc.exists) {
       field.value = doc.data().value || "";
     }
@@ -10,7 +10,7 @@ function loadField(field) {
 
   // 🔥 2. Waarde opslaan in Firebase
   field.addEventListener('input', () => {
-    db.collection("media_fields").doc(key).set({
+    db.collection("27_media_fields").doc(key).set({
       value: field.value
     });
   });

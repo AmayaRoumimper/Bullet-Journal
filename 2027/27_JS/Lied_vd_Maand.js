@@ -4,7 +4,7 @@ inputs.forEach(input => {
     const key = "lied_" + input.dataset.maand;
 
     // 🔥 1. Tekst laden uit Firebase
-    db.collection("liedjes").doc(key).get().then(doc => {
+    db.collection("27_liedjes").doc(key).get().then(doc => {
         if (doc.exists) {
             input.value = doc.data().value || "";
         }
@@ -12,7 +12,7 @@ inputs.forEach(input => {
 
     // 🔥 2. Tekst opslaan in Firebase
     input.addEventListener('input', () => {
-        db.collection("liedjes").doc(key).set({
+        db.collection("27_liedjes").doc(key).set({
             value: input.value
         });
     });

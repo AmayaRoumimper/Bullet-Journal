@@ -31,7 +31,7 @@ vakjes.forEach((vak, index) => {
 
     const key = "weer_vak_" + index;
 
-    db.collection("weer_vakken").doc(key).get().then(doc => {
+    db.collection("27_weer_vakken").doc(key).get().then(doc => {
         if (doc.exists) {
             const kleur = doc.data().kleur;
             vak.style.backgroundColor = kleur;
@@ -59,7 +59,7 @@ vakjes.forEach((vak, index) => {
         vak.style.backgroundColor = nieuweKleur;
         vak.dataset.kleur = nieuweKleur;
 
-        db.collection("weer_vakken").doc(key).set({
+        db.collection("27_weer_vakken").doc(key).set({
             kleur: nieuweKleur
         });
     });

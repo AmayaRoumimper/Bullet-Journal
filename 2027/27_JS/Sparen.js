@@ -8,14 +8,14 @@ function loadFields() {
     bedragVakken.forEach(vak => {
         const key = vak.dataset.key;
 
-        db.collection("spaarpot").doc(key).get().then(doc => {
+        db.collection("27_spaarpot").doc(key).get().then(doc => {
             if (doc.exists) {
                 vak.value = doc.data().value || "";
             }
         });
 
         vak.addEventListener("input", () => {
-            db.collection("spaarpot").doc(key).set({
+            db.collection("27_spaarpot").doc(key).set({
                 value: vak.value
             });
             checkEnVulPot();
@@ -26,14 +26,14 @@ function loadFields() {
     datumVakken.forEach(vak => {
         const key = vak.dataset.key;
 
-        db.collection("spaarpot").doc(key).get().then(doc => {
+        db.collection("27_spaarpot").doc(key).get().then(doc => {
             if (doc.exists) {
                 vak.value = doc.data().value || "";
             }
         });
 
         vak.addEventListener("input", () => {
-            db.collection("spaarpot").doc(key).set({
+            db.collection("27_spaarpot").doc(key).set({
                 value: vak.value
             });
             checkEnVulPot();
@@ -63,14 +63,14 @@ function checkEnVulPot() {
     }
 
     // opslaan in Firebase
-    db.collection("spaarpot_status").doc("lijnen").set({
+    db.collection("27_spaarpot_status").doc("lijnen").set({
         completeLijnen: completeLijnen
     });
 }
 
 /* --- LADEN VAN COMPLETE LIJNEN --- */
 function loadPotStatus() {
-    db.collection("spaarpot_status").doc("lijnen").get().then(doc => {
+    db.collection("27_spaarpot_status").doc("27_lijnen").get().then(doc => {
         if (doc.exists) {
             const saved = doc.data().completeLijnen || 0;
 
