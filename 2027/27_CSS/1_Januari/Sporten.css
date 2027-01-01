@@ -78,7 +78,7 @@ nav a:hover {
 }
 
 .header {
-  background: #750000;
+  background: #080080;
   color: #ffffff;
   padding: 8px;
   border: 1px solid #ffffff;
@@ -88,7 +88,7 @@ nav a:hover {
 }
 
 .dag {
-  background: #750000;
+  background: #080080;
   color: #ffffff;
   text-align: center;
   padding: 8px;
@@ -97,7 +97,7 @@ nav a:hover {
 }
 
 .vak {
-  background: #750000;
+  background: #080080;
   width: 40px;
   height: 40px;
   border: 1px solid #ffffff;

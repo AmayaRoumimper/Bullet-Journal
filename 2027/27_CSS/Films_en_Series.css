@@ -67,7 +67,7 @@ nav a:hover {
 }
 
 .media-item {
-  background: #750000;
+  background: #080080;
   border: 2px solid #ffffff;
   border-radius: 6px;
   padding: 20px;
@@ -81,7 +81,7 @@ nav a:hover {
 
 .media-item select,
 .media-item input {
-  background: #750000;
+  background: #080080;
   color: #ffffff;
   border: 1px solid #ffffff;
   border-radius: 4px;

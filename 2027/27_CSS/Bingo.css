@@ -64,7 +64,7 @@ nav a:hover {
 }
 
 .bingo-vak {
-  background: #750000;
+  background: #080080;
   border: 2px solid #ffffff;
   border-radius: 6px;
   height: 150px;
@@ -78,9 +78,9 @@ nav a:hover {
 .bingo-input {
   max-width: 75%;
   max-height: 75%;
-  background: #750000;
+  background: #080080;
   color: #ffffff;
-  border: 1px solid #750000;
+  border: 1px solid #080080;
   border-radius: 4px;
   text-align: center;
   font-family: "Georgia", serif;
